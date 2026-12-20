@@ -1,0 +1,2389 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="tool">
+  <meta name="design-style" content="briefing">
+  <title>Ôn tập Writing Tiếng Anh 12 — 6 Mã đề (1201–1206)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces: warm stone-white paper */
+      --background: #faf9f5;
+      --surface-container-low: #ffffff;
+      --surface-container: #f1efe8;
+      --surface-container-high: #e6e2d6;
+
+      /* Ink */
+      --on-surface: #17181a;
+      --on-surface-variant: #56585c;
+
+      /* Rules */
+      --outline: #17181a;
+      --outline-variant: #dedad0;
+      --outline-control: #c8c4b8;
+
+      /* Accents */
+      --primary: #17181a;
+      --on-primary: #faf9f5;
+      --primary-container: #f2b705;
+      --on-primary-container: #17181a;
+      --secondary: #1f4e5f;
+      --secondary-container: #e6f0f3;
+      --on-secondary-container: #143642;
+      --tertiary: #785008;
+      --tertiary-container: #f5e6c4;
+      --error: #b42318;
+      --on-error: #ffffff;
+      --error-container: #fef1f0;
+
+      /* Semantic */
+      --positive: #1f6b48;
+      --on-positive: #ffffff;
+      --positive-container: #eaf5ef;
+      --warning: #925806;
+      --warning-container: #fdf4dc;
+
+      /* Data series */
+      --data-1: #1f4e5f;
+      --data-2: #d99000;
+      --data-3: #2b6e52;
+      --data-4: #b84a39;
+      --data-context: #c4bfb2;
+
+      /* Focus */
+      --focus: #1f4e5f;
+
+      /* Fonts */
+      --font-headline: 'Source Serif 4', serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+      --font-label: 'Geist Mono', 'Plus Jakarta Sans', monospace;
+
+      /* Shape */
+      --rounded: 0.25rem;
+      --rounded-lg: 0.375rem;
+      --rounded-full: 0.25rem;
+
+      /* Style effects */
+      --section-rule: 1.5px solid var(--outline);
+      --card-border: 1px solid var(--outline-variant);
+      --control-border: 1px solid var(--outline-control);
+      --badge-radius: 2px;
+      --heading-tracking: -0.02em;
+      --label-tracking: 0.04em;
+
+      /* Type scale (Focused Tool) */
+      --display-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.35rem);
+      --headline-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
+      --subhead-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+      --body-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+      --label-size: 0.75rem;
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: inherit;
+    }
+
+    .page-grid {
+      display: grid;
+      gap: var(--space-lg);
+      padding: var(--space-lg);
+      max-width: 1240px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Focus rings */
+    :focus-visible {
+      outline: 2.5px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    /* Briefing Dossier Bar */
+    .dossier-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      border-bottom: var(--section-rule);
+      padding-bottom: var(--space-sm);
+      margin-bottom: var(--space-md);
+    }
+    .dossier-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .dossier-pill {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 0.72rem;
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--badge-radius);
+      white-space: nowrap;
+    }
+    .dossier-meta {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      letter-spacing: 0.02em;
+    }
+
+    /* Editorial Header */
+    .title {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--display-size);
+      letter-spacing: var(--heading-tracking);
+      line-height: 1.12;
+      color: var(--on-surface);
+      margin: 0;
+    }
+    .standfirst {
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: var(--subhead-size);
+      color: var(--secondary);
+      margin: var(--space-sm) 0 0 0;
+      max-width: 72ch;
+    }
+
+    /* Summary Metrics Row */
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .figure-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+    }
+    .figure-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 500;
+      color: var(--on-surface-variant);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      margin-bottom: var(--space-xs);
+    }
+    .figure-value {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: clamp(1.5rem, 1.25rem + 0.8vw, 2rem);
+      line-height: 1.15;
+      color: var(--on-surface);
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    .figure-sub {
+      font-size: 0.85rem;
+      color: var(--on-surface-variant);
+      margin-top: var(--space-xs);
+    }
+    .progress-track {
+      width: 100%;
+      height: 6px;
+      background: var(--surface-container-high);
+      border-radius: var(--rounded);
+      overflow: hidden;
+      margin-top: var(--space-sm);
+    }
+    .progress-fill {
+      height: 100%;
+      background: var(--secondary);
+      transition: width var(--dur-short) var(--ease-out);
+    }
+    .progress-fill.is-positive {
+      background: var(--positive);
+    }
+
+    /* Controls Toolbar */
+    .toolbar-panel {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .toolbar-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: var(--space-md);
+    }
+    .filter-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      flex: 1 1 280px;
+    }
+    .field-label {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--on-surface);
+    }
+    .tab-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+    .chip-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: 0 var(--space-md);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      border: var(--control-border);
+      border-radius: var(--rounded);
+      font-weight: 600;
+      font-size: 0.875rem;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+    }
+    .chip-btn:hover {
+      background: var(--surface-container);
+    }
+    .chip-btn.is-active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+    .chip-count {
+      font-family: var(--font-label);
+      font-size: 0.72rem;
+      padding: 0.1rem 0.35rem;
+      border-radius: var(--badge-radius);
+      background: var(--surface-container);
+      color: var(--on-surface-variant);
+    }
+    .chip-btn.is-active .chip-count {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+
+    .select-control {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-xl) var(--space-xs) var(--space-md);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      border: var(--control-border);
+      border-radius: var(--rounded);
+      font-weight: 500;
+      font-size: 0.9rem;
+      cursor: pointer;
+      width: 100%;
+      max-width: 340px;
+    }
+
+    .action-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: 0 var(--space-md);
+      border-radius: var(--rounded);
+      font-weight: 600;
+      font-size: 0.875rem;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out), opacity var(--dur-micro) var(--ease-out);
+    }
+    .btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: var(--on-primary);
+    }
+    .btn-primary:hover:not(:disabled) {
+      background: var(--secondary);
+    }
+    .btn-secondary {
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      border-color: var(--outline-control);
+    }
+    .btn-secondary:hover:not(:disabled) {
+      background: var(--surface-container);
+    }
+    .btn-ai {
+      background: var(--secondary-container);
+      color: var(--on-secondary-container);
+      border-color: var(--outline-variant);
+    }
+    .btn-ai:hover:not(:disabled) {
+      background: var(--surface-container-high);
+    }
+    .btn-ai.is-open {
+      background: var(--secondary);
+      color: var(--on-primary);
+      border-color: var(--secondary);
+    }
+    .btn-danger-armed {
+      background: var(--error);
+      color: var(--on-error);
+      border-color: var(--error);
+    }
+    .btn-sm {
+      min-height: 36px;
+      padding: 0 var(--space-sm);
+      font-size: 0.8125rem;
+    }
+
+    /* Toggle switch */
+    .mode-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: 0 var(--space-md);
+      background: var(--surface-container);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      cursor: pointer;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--on-surface);
+    }
+    .mode-toggle input {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--secondary);
+      cursor: pointer;
+    }
+
+    /* Main Workspace Layout: Asymmetric 2-column */
+    .workspace-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 330px;
+      gap: var(--space-lg);
+      align-items: start;
+    }
+    .questions-col {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .sidebar-col {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    /* Exam Section Divider */
+    .exam-divider {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      border-bottom: var(--section-rule);
+      padding-bottom: var(--space-sm);
+      margin-top: var(--space-md);
+    }
+    .exam-divider:first-child {
+      margin-top: 0;
+    }
+    .exam-divider-left {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .exam-title {
+      font-family: var(--font-headline);
+      font-size: var(--headline-size);
+      font-weight: 600;
+      margin: 0;
+      color: var(--on-surface);
+    }
+
+    /* Question Card */
+    .q-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+      transition: box-shadow var(--dur-short) var(--ease-out);
+    }
+    .q-card.state-correct {
+      border-left: 4px solid var(--positive);
+    }
+    .q-card.state-near {
+      border-left: 4px solid var(--warning);
+    }
+    .q-card.state-wrong {
+      border-left: 4px solid var(--error);
+    }
+    .q-card.state-revealed {
+      border-left: 4px solid var(--secondary);
+    }
+
+    .q-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+    .q-meta-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .index-num {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: var(--label-size);
+      color: var(--secondary);
+      background: var(--secondary-container);
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--badge-radius);
+    }
+    .tag-topic {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--tertiary);
+      background: var(--tertiary-container);
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded);
+    }
+    .status-badge {
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--badge-radius);
+    }
+    .status-idle {
+      background: var(--surface-container);
+      color: var(--on-surface-variant);
+    }
+    .status-correct {
+      background: var(--positive-container);
+      color: var(--positive);
+    }
+    .status-near {
+      background: var(--warning-container);
+      color: var(--warning);
+    }
+    .status-wrong {
+      background: var(--error-container);
+      color: var(--error);
+    }
+    .status-revealed {
+      background: var(--secondary-container);
+      color: var(--secondary);
+    }
+
+    .q-prompt-box {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .q-source-text {
+      font-size: 1.05rem;
+      font-weight: 500;
+      color: var(--on-surface);
+      margin: 0;
+    }
+    .q-cue {
+      display: inline-block;
+      font-style: italic;
+      font-size: 0.875rem;
+      color: var(--secondary);
+      font-weight: 600;
+    }
+
+    .q-starter-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      background: var(--surface-container);
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      font-size: 0.9375rem;
+    }
+    .q-starter-text {
+      font-weight: 600;
+      color: var(--on-surface);
+    }
+    .q-starter-arrow {
+      color: var(--secondary);
+      font-weight: 700;
+      margin-right: var(--space-xs);
+    }
+
+    .q-input-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .input-hint-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-xs);
+    }
+    .q-input {
+      width: 100%;
+      min-height: 46px;
+      padding: var(--space-sm) var(--space-md);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      border: var(--control-border);
+      border-radius: var(--rounded);
+      font-size: 0.98rem;
+      line-height: 1.45;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .q-input:focus {
+      background: var(--surface-container-low);
+    }
+
+    .q-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    /* Feedback panel */
+    .feedback-box {
+      padding: var(--space-md);
+      border-radius: var(--rounded);
+      font-size: 0.92rem;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .feedback-box.is-correct {
+      background: var(--positive-container);
+      color: var(--on-surface);
+      border: 1px solid var(--positive);
+    }
+    .feedback-box.is-near {
+      background: var(--warning-container);
+      color: var(--on-surface);
+      border: 1px solid var(--warning);
+    }
+    .feedback-box.is-wrong {
+      background: var(--error-container);
+      color: var(--on-surface);
+      border: 1px solid var(--error);
+    }
+    .feedback-box.is-revealed {
+      background: var(--secondary-container);
+      color: var(--on-surface);
+      border: 1px solid var(--secondary);
+    }
+    .feedback-title {
+      font-weight: 700;
+    }
+    .feedback-title.t-correct { color: var(--positive); }
+    .feedback-title.t-near { color: var(--warning); }
+    .feedback-title.t-wrong { color: var(--error); }
+    .feedback-title.t-revealed { color: var(--secondary); }
+
+    .answer-line {
+      font-weight: 600;
+      color: var(--on-surface);
+      background: var(--surface-container-low);
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded);
+      border: var(--card-border);
+    }
+    .alt-answers {
+      font-size: 0.85rem;
+      color: var(--on-surface-variant);
+    }
+    .diagnostic-note {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--error);
+      background: var(--surface-container-low);
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded);
+      border-left: 3px solid var(--error);
+    }
+    .diagnostic-note.is-near {
+      color: var(--warning);
+      border-left-color: var(--warning);
+    }
+
+    /* AI Explanation Drawer (Briefing .aside-box style) */
+    .ai-drawer {
+      background: var(--surface-container);
+      border-top: var(--section-rule);
+      border-radius: 0 0 var(--rounded) var(--rounded);
+      padding: var(--space-md) var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+      animation: fadeSlide var(--dur-short) var(--ease-out);
+    }
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .ai-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+    .ai-badge-group {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .ai-pill {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      font-weight: 700;
+      font-size: 0.72rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 0.15rem 0.45rem;
+      border-radius: var(--badge-radius);
+    }
+    .ai-title {
+      font-weight: 700;
+      color: var(--secondary);
+      font-size: 0.95rem;
+    }
+    .ai-formula {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-left: 3px solid var(--secondary);
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      font-family: var(--font-label);
+      font-size: 0.85rem;
+      color: var(--on-surface);
+    }
+    .ai-steps {
+      margin: 0;
+      padding-left: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      font-size: 0.92rem;
+    }
+    .ai-trap {
+      background: var(--warning-container);
+      color: var(--on-surface);
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      font-size: 0.875rem;
+    }
+    .ai-trap strong {
+      color: var(--warning);
+    }
+
+    /* Sidebar Dossier */
+    .aside-box {
+      background: var(--surface-container);
+      border-top: var(--section-rule);
+      padding: var(--space-md) var(--space-lg);
+      border-radius: 0 0 var(--rounded-lg) var(--rounded-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .aside-heading {
+      font-family: var(--font-headline);
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin: 0;
+      color: var(--on-surface);
+    }
+    .topic-stat-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .topic-stat-btn {
+      width: 100%;
+      text-align: left;
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .topic-stat-btn:hover {
+      background: var(--surface-container-high);
+    }
+    .topic-stat-btn.is-active {
+      border-color: var(--secondary);
+      background: var(--secondary-container);
+    }
+    .topic-stat-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--on-surface);
+    }
+    .topic-stat-count {
+      font-family: var(--font-label);
+      font-size: 0.78rem;
+      color: var(--secondary);
+    }
+    .mini-bar {
+      width: 100%;
+      height: 4px;
+      background: var(--surface-container-high);
+      border-radius: var(--rounded);
+      overflow: hidden;
+    }
+    .mini-bar-fill {
+      height: 100%;
+      background: var(--data-1);
+      transition: width var(--dur-short) var(--ease-out);
+    }
+
+    .formula-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .formula-item {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+      font-size: 0.85rem;
+    }
+    .formula-item-title {
+      font-weight: 700;
+      color: var(--secondary);
+      margin-bottom: var(--space-xs);
+    }
+    .formula-item-code {
+      font-family: var(--font-label);
+      font-size: 0.78rem;
+      color: var(--on-surface);
+      line-height: 1.45;
+    }
+
+    /* Footer */
+    .page-footer {
+      border-top: var(--section-rule);
+      padding-top: var(--space-md);
+      margin-top: var(--space-lg);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      font-size: 0.82rem;
+      color: var(--on-surface-variant);
+    }
+
+    .inline-notice {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--secondary);
+      min-height: 1.2em;
+    }
+
+    .empty-state {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-xl);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 920px) {
+      .workspace-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    @media (max-width: 640px) {
+      .page-grid {
+        padding: var(--space-md);
+        gap: var(--space-md);
+      }
+      .q-card {
+        padding: var(--space-md);
+      }
+      .toolbar-panel {
+        padding: var(--space-md);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-grid">
+    <!-- Header Dossier -->
+    <header>
+      <div class="dossier-bar">
+        <div class="dossier-left">
+          <span class="dossier-pill">TIẾNG ANH 12 • GLOBAL SUCCESS</span>
+          <span class="dossier-meta">ÔN TẬP CUỐI HỌC KÌ 1 (2026–2027)</span>
+        </div>
+        <span class="dossier-meta">6 MÃ ĐỀ (1201–1206) • 24 CÂU VIẾT LẠI CÂU</span>
+      </div>
+      <h1 class="title">Luyện tập Viết lại câu &amp; Kết hợp câu (Câu 25–28)</h1>
+      <p class="standfirst">Làm bài trực tiếp trên từng mã đề, chấm điểm tự động theo nhiều biến thể đáp án chuẩn và xem phân tích ngữ pháp chi tiết từ A.I.</p>
+    </header>
+
+    <!-- Summary Metrics (Lead with current state) -->
+    <section class="summary-grid" aria-label="Tổng quan tiến độ học tập">
+      <div class="figure-card">
+        <div class="figure-label">Tiến độ hoàn thành</div>
+        <div class="figure-value" id="stat-progress">0 / 24</div>
+        <div class="figure-sub" id="stat-progress-sub">Chưa có câu nào được kiểm tra</div>
+        <div class="progress-track" aria-hidden="true">
+          <div class="progress-fill" id="bar-progress" style="width: 0%;"></div>
+        </div>
+      </div>
+
+      <div class="figure-card">
+        <div class="figure-label">Số câu trả lời đúng</div>
+        <div class="figure-value" id="stat-correct">0 / 24</div>
+        <div class="figure-sub" id="stat-accuracy-sub">Tỷ lệ chính xác: 0%</div>
+        <div class="progress-track" aria-hidden="true">
+          <div class="progress-fill is-positive" id="bar-correct" style="width: 0%;"></div>
+        </div>
+      </div>
+
+      <div class="figure-card">
+        <div class="figure-label" id="stat-exam-label">Điểm mã đề đang xem</div>
+        <div class="figure-value" id="stat-exam-score">0.00 / 6.00</div>
+        <div class="figure-sub" id="stat-exam-sub">Mỗi câu viết đúng đạt 0.25 điểm (1.00 điểm / mã đề)</div>
+      </div>
+    </section>
+
+    <!-- Filter & Control Toolbar -->
+    <section class="toolbar-panel" aria-label="Bộ lọc bài tập và tùy chọn làm bài">
+      <div class="toolbar-row">
+        <div class="filter-group">
+          <span class="field-label">Chọn mã đề ôn tập</span>
+          <div class="tab-row" id="exam-tabs" role="tablist" aria-label="Danh sách mã đề">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+
+        <div class="filter-group" style="flex: 0 1 320px;">
+          <label class="field-label" for="topic-filter">Lọc theo chuyên đề ngữ pháp</label>
+          <select id="topic-filter" class="select-control" onchange="setTopicFilter(this.value)">
+            <option value="all">Tất cả chuyên đề (24 câu)</option>
+            <option value="present_perfect">Thì Hiện tại hoàn thành (since / for / never / time)</option>
+            <option value="double_comp">So sánh kép (The more ..., the ...)</option>
+            <option value="conjunctions">Liên từ &amp; Mệnh đề (so, because, although, yet, so that, when)</option>
+            <option value="rel_clause">Mệnh đề quan hệ nối tiếp (, which)</option>
+            <option value="other_structures">Tính từ ghép &amp; Câu điều kiện loại 1</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="toolbar-row">
+        <label class="mode-toggle">
+          <input type="checkbox" id="exam-mode-checkbox" onchange="toggleExamMode(this.checked)">
+          <span>Chế độ Thi thử (Ẩn nhãn chuyên đề trước khi nộp)</span>
+        </label>
+
+        <div class="action-row">
+          <button type="button" class="btn btn-primary" onclick="checkAllVisible()">
+            Chấm các câu đã nhập
+          </button>
+          <button type="button" class="btn btn-secondary" onclick="revealAllVisible()">
+            Hiện đáp án &amp; Giải thích A.I
+          </button>
+          <button type="button" class="btn btn-secondary" onclick="exportProgress()">
+            Tải bài làm (.txt)
+          </button>
+          <button type="button" class="btn btn-secondary" id="reset-all-btn" onclick="handleResetAll(this)">
+            Làm lại tất cả
+          </button>
+        </div>
+      </div>
+      <div class="inline-notice" id="toolbar-notice" aria-live="polite"></div>
+    </section>
+
+    <!-- Main Workspace: Questions + Grammar Dossier Sidebar -->
+    <main class="workspace-grid">
+      <div class="questions-col" id="questions-container">
+        <!-- Rendered by JS -->
+      </div>
+
+      <aside class="sidebar-col" aria-label="Thống kê chuyên đề và sổ tay công thức">
+        <div class="aside-box">
+          <h2 class="aside-heading">Mức độ làm chủ theo chuyên đề</h2>
+          <div class="topic-stat-list" id="topic-stats-container">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+
+        <div class="aside-box">
+          <h2 class="aside-heading">Sổ tay công thức trọng tâm</h2>
+          <div class="formula-list">
+            <div class="formula-item">
+              <div class="formula-item-title">1. Hiện tại hoàn thành ↔ Quá khứ đơn</div>
+              <div class="formula-item-code">
+                • started/began + V-ing ... ago ↔ have/has + V3/ed ... for<br>
+                • began ... in [năm] ↔ have/has + V3/ed ... since [năm]<br>
+                • last + V2/ed ... ago ↔ haven't/hasn't + V3/ed ... for<br>
+                • This is the + nhất + S + ever + V3 ↔ S + never + V3 + hơn + than this
+              </div>
+            </div>
+            <div class="formula-item">
+              <div class="formula-item-title">2. So sánh kép (Double Comparatives)</div>
+              <div class="formula-item-code">
+                • The + adj/adv-er + S + V, the + adj/adv-er + S + V<br>
+                • The more (+ N / adj dài) + S + V, the more (+ N / adj dài) + S + V
+              </div>
+            </div>
+            <div class="formula-item">
+              <div class="formula-item-title">3. Liên từ &amp; Mệnh đề phụ thuộc</div>
+              <div class="formula-item-code">
+                • Although + MĐ1, MĐ2 (bỏ "but")<br>
+                • MĐ nguyên nhân, so + MĐ kết quả (bỏ "because")<br>
+                • MĐ1, yet + MĐ2 (thay "However")<br>
+                • MĐ quá khứ + so that + S + could + V-inf
+              </div>
+            </div>
+            <div class="formula-item">
+              <div class="formula-item-title">4. Mệnh đề quan hệ nối tiếp (, which)</div>
+              <div class="formula-item-code">
+                • MĐ1, which + V(số ít)... (thay cho "This" / cả mệnh đề trước; luôn có dấu phẩy)
+              </div>
+            </div>
+            <div class="formula-item">
+              <div class="formula-item-title">5. Tính từ ghép &amp; Điều kiện loại 1</div>
+              <div class="formula-item-code">
+                • a/an + [số đếm]-[danh từ số ít] + N (vd: a three-month job)<br>
+                • If + S + V(HTĐ), S + will + V-inf
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="page-footer">
+      <span>Nguồn đề: Tổng hợp phần Writing theo dạng bài (6 Mã đề 1201–1206) — Tiếng Anh 12 Global Success, Trường THPT Bù Đăng, tỉnh Đồng Nai.</span>
+      <span>Trạng thái làm bài được tự động lưu trong phiên học.</span>
+    </footer>
+  </div>
+
+  <api-shim></api-shim>
+
+  <script>
+    // =========================================================================
+    // 1. DỮ LIỆU ĐỀ BÀI, ĐÁP ÁN CHUẨN & GIẢI THÍCH A.I (24 CÂU - 6 MÃ ĐỀ)
+    // =========================================================================
+    const TOPIC_LABELS = {
+      present_perfect: `Hiện tại hoàn thành`,
+      double_comp: `So sánh kép`,
+      conjunctions: `Liên từ & Mệnh đề`,
+      rel_clause: `Mệnh đề quan hệ (, which)`,
+      other_structures: `Tính từ ghép & ĐK loại 1`
+    };
+
+    const EXAMS = [`1201`, `1202`, `1203`, `1204`, `1205`, `1206`];
+
+    const QUESTIONS = [
+      // --- MÃ ĐỀ 1201 ---
+      {
+        id: `1201-25`,
+        exam: `1201`,
+        qNum: 25,
+        topic: `present_perfect`,
+        prompt: `They started building this new urban area two years ago.`,
+        cue: `Use “for”`,
+        starter: `They have`,
+        answers: [
+          `They have built this new urban area for two years.`,
+          `They have been building this new urban area for two years.`
+        ],
+        formula: `S + started/began + V-ing + O + [thời gian] + ago  ⇔  S + have/has + V3/ed (hoặc been V-ing) + O + for + [thời gian]`,
+        aiSteps: [
+          `<strong>Bước 1 — Xác định thì:</strong> Động từ <em>started</em> và trạng từ <em>ago</em> ở câu gốc cho biết hành động bắt đầu trong quá khứ và kéo dài tới hiện tại → chuyển sang thì <strong>Hiện tại hoàn thành</strong> (hoặc Hiện tại hoàn thành tiếp diễn).`,
+          `<strong>Bước 2 — Biến đổi động từ:</strong> Bỏ <em>started</em>; giữ động từ chính <em>build</em> chuyển thành phân từ 2 <strong>built</strong> sau <em>They have</em> (hoặc dùng <strong>been building</strong> để nhấn mạnh quá trình đang tiếp diễn).`,
+          `<strong>Bước 3 — Biến đổi trạng ngữ thời gian:</strong> Đổi <em>two years ago</em> thành khoảng thời gian <strong>for two years</strong> (nhớ bỏ <em>ago</em>).`
+        ],
+        trap: `Lỗi hay gặp: Viết nhầm thành "They have started building..." (giữ lại started) hoặc quên xóa chữ "ago" ở cuối câu ("for two years ago").`,
+        checkDiagnostics: function(norm) {
+          if (norm.includes(`ago`)) return `Phát hiện lỗi: Bạn vẫn giữ từ "ago" ở cuối câu. Khi đã dùng "for two years" ở thì Hiện tại hoàn thành, bắt buộc phải bỏ "ago".`;
+          if (norm.includes(`started`)) return `Phát hiện lỗi: Bạn không cần giữ lại động từ "started". Hãy chuyển động từ chính "build" thành "built" (hoặc "been building").`;
+          if (norm.includes(`since`)) return `Chú ý: Đề yêu cầu dùng "for" (đi với khoảng thời gian "two years"), không dùng "since".`;
+          return ``;
+        }
+      },
+      {
+        id: `1201-26`,
+        exam: `1201`,
+        qNum: 26,
+        topic: `double_comp`,
+        prompt: `As people use more private cars, the air becomes more polluted.`,
+        cue: `Use “The more ..., the more ...”`,
+        starter: `The more private cars`,
+        answers: [
+          `The more private cars people use, the more polluted the air becomes.`
+        ],
+        formula: `The + more + [N] + S1 + V1,  the + more + [adj dài] + S2 + V2`,
+        aiSteps: [
+          `<strong>Bước 1 — Xử lý vế 1:</strong> Bỏ liên từ <em>As</em>. Đưa cụm danh từ <em>private cars</em> đi liền sau <em>The more</em>, rồi tới chủ ngữ + động từ <em>people use</em> → <strong>The more private cars people use,</strong>`,
+          `<strong>Bước 2 — Xử lý vế 2:</strong> Tính từ <em>polluted</em> là tính từ dài nên đi sau <em>the more</em> → <strong>the more polluted</strong>, theo sau là chủ ngữ + động từ <em>the air becomes</em>.`,
+          `<strong>Bước 3 — Kiểm tra dấu câu:</strong> Bắt buộc có dấu phẩy (,) ngăn cách giữa hai mệnh đề so sánh kép.`
+        ],
+        trap: `Lỗi hay gặp: Đặt "more" tách rời khỏi "private cars" (sai: "The more people use private cars...") hoặc đặt "the air becomes" trước "more polluted".`,
+        checkDiagnostics: function(norm) {
+          if (norm.startsWith(`the more people`)) return `Phát hiện lỗi: Cụm danh từ "private cars" phải đứng ngay sau "The more" ("The more private cars people use...").`;
+          if (norm.includes(`the air becomes more polluted`)) return `Phát hiện lỗi: Ở vế 2, phải đảo "the more polluted" lên đầu vế trước "the air becomes".`;
+          return ``;
+        }
+      },
+      {
+        id: `1201-27`,
+        exam: `1201`,
+        qNum: 27,
+        topic: `conjunctions`,
+        prompt: `Mai wants to become a tour guide. She is practising English every day.`,
+        cue: `Use “so”`,
+        starter: `Mai wants`,
+        answers: [
+          `Mai wants to become a tour guide, so she is practising English every day.`,
+          `Mai wants to become a tour guide, so she is practicing English every day.`
+        ],
+        formula: `Mệnh đề nguyên nhân + , so + Mệnh đề kết quả`,
+        aiSteps: [
+          `<strong>Bước 1 — Xác định quan hệ logic:</strong> Mai muốn trở thành hướng dẫn viên (Nguyên nhân) → Cô ấy luyện tiếng Anh mỗi ngày (Kết quả).`,
+          `<strong>Bước 2 — Nối hai câu với "so":</strong> Thay dấu chấm giữa hai câu bằng <strong>, so</strong> (có dấu phẩy đứng trước liên từ kết hợp <em>so</em>).`,
+          `<strong>Bước 3 — Định dạng chữ viết:</strong> Chữ <em>She</em> đầu câu thứ hai viết thường thành <strong>she</strong>.`
+        ],
+        trap: `Lỗi hay gặp: Quên dấu phẩy trước "so" khi ghép hai mệnh đề độc lập thành câu ghép.`,
+        checkDiagnostics: function(norm) {
+          if (norm.includes(`because`)) return `Chú ý: Đề yêu cầu dùng liên từ "so", không dùng "because".`;
+          return ``;
+        }
+      },
+      {
+        id: `1201-28`,
+        exam: `1201`,
+        qNum: 28,
+        topic: `conjunctions`,
+        prompt: `The salary is not very high, but Mr Hung still loves his teaching job.`,
+        cue: `Use “Although”`,
+        starter: `Although`,
+        answers: [
+          `Although the salary is not very high, Mr Hung still loves his teaching job.`,
+          `Although the salary isn't very high, Mr Hung still loves his teaching job.`,
+          `Although the salary is not very high, Mr Hung loves his teaching job.`
+        ],
+        formula: `Although + S1 + V1, S2 + V2  (tuyệt đối KHÔNG dùng "but")`,
+        aiSteps: [
+          `<strong>Bước 1 — Đặt "Although" đầu câu:</strong> Viết thường chữ <em>The</em> thành <strong>the salary is not very high,</strong>.`,
+          `<strong>Bước 2 — Bỏ liên từ "but":</strong> Trong tiếng Anh, <em>Although</em> và <em>but</em> không bao giờ cùng xuất hiện trong một câu. Giữ nguyên dấu phẩy ngăn cách hai mệnh đề.`,
+          `<strong>Bước 3 — Giữ nguyên vế 2:</strong> Chép lại chính xác <strong>Mr Hung still loves his teaching job.</strong>`
+        ],
+        trap: `Lỗi kinh điển: Giữ nguyên chữ "but" ở vế sau ("Although ..., but Mr Hung..."). Đây là lỗi ngữ pháp rất nặng trong bài thi.`,
+        checkDiagnostics: function(norm) {
+          if (norm.includes(`but`)) return `Phát hiện lỗi kinh điển: Khi đã dùng "Although", tuyệt đối phải BỎ từ "but" ở giữa câu!`;
+          return ``;
+        }
+      },
+
+      // --- MÃ ĐỀ 1202 ---
+      {
+        id: `1202-25`,
+        exam: `1202`,
+        qNum: 25,
+        topic: `present_perfect`,
+        prompt: `This is the most modern metro system I have ever seen.`,
+        cue: `Use “never”`,
+        starter: `I have`,
+        answers: [
+          `I have never seen a more modern metro system than this.`,
+          `I have never seen a more modern metro system than this one.`,
+          `I have never seen such a modern metro system.`,
+          `I have never seen such a modern metro system as this.`
+        ],
+        formula: `This is the + [so sánh nhất] + N + S + have/has + ever + V3/ed  ⇔  S + have/has + never + V3/ed + a/an + [so sánh hơn] + N + than this (one)`,
+        aiSteps: [
+          `<strong>Bước 1 — Đổi cấu trúc phủ định kinh nghiệm:</strong> Đổi <em>I have ever seen</em> thành <strong>I have never seen</strong> (bỏ <em>ever</em> vì đã có <em>never</em>).`,
+          `<strong>Bước 2 — Hạ cấp so sánh nhất xuống so sánh hơn:</strong> <em>the most modern metro system</em> → <strong>a more modern metro system</strong> (nhớ có mạo từ <em>a</em> trước danh từ đếm được số ít <em>system</em>).`,
+          `<strong>Bước 3 — Thêm vế đối chiếu:</strong> Kết thúc bằng <strong>than this</strong> (hoặc <em>than this one</em>). Cách khác: dùng cấu trúc <em>such a modern metro system</em>.`
+        ],
+        trap: `Lỗi hay gặp: Quên mạo từ "a" trước "more modern metro system", hoặc giữ cả "ever" và "never" cùng lúc.`,
+        checkDiagnostics: function(norm) {
+          if (norm.includes(`ever`) && norm.includes(`never`)) return `Phát hiện lỗi: Đã dùng "never" thì phải bỏ "ever" (không viết "never ever" trong dạng bài này).`;
+          if (norm.includes(`the most modern`)) return `Phát hiện lỗi: Với "I have never seen...", cần đổi "the most modern" thành so sánh hơn "a more modern ... than this" (hoặc "such a modern ...").`;
+          if (norm.includes(`seen more modern`)) return `Thiếu mạo từ: Cụm danh từ số ít "metro system" cần có mạo từ "a" → "a more modern metro system".`;
+          return ``;
+        }
+      },
+      {
+        id: `1202-26`,
+        exam: `1202`,
+        qNum: 26,
+        topic: `double_comp`,
+        prompt: `As technology develops faster, workers need to learn more new skills.`,
+        cue: `Use “The faster ..., the more ...”`,
+        starter: `The faster`,
+        answers: [
+          `The faster technology develops, the more new skills workers need to learn.`
+        ],
+        formula: `The + adv-er + S1 + V1,  the + more + N + S2 + V2`,
+        aiSteps: [
+          `<strong>Bước 1 — Vế 1:</strong> Đưa trạng từ so sánh hơn <em>faster</em> lên ngay sau <em>The</em>, bỏ <em>As</em> → <strong>The faster technology develops,</strong>`,
+          `<strong>Bước 2 — Vế 2:</strong> Xác định cụm danh từ chứa <em>more</em> là <em>more new skills</em> → đưa cả cụm lên sau <em>the</em>: <strong>the more new skills workers need to learn.</strong>`,
+          `<strong>Bước 3 — Kiểm tra trật tự:</strong> Không đảo trợ động từ (không viết <em>do workers need</em>).`
+        ],
+        trap: `Lỗi hay gặp: Chỉ đưa "The more" lên đầu vế 2 mà để lại "new skills" phía sau ("the more workers need to learn new skills" — sai trật tự).`,
+        checkDiagnostics: function(norm) {
+          if (norm.includes(`the more workers need`)) return `Phát hiện lỗi trật tự: Danh từ "new skills" phải đi liền ngay sau "the more" ("the more new skills workers need to learn").`;
+          if (norm.includes(`more faster`)) return `Phát hiện lỗi: "fast" là trạng từ ngắn nên dùng "faster", không dùng "more faster".`;
+          return ``;
+        }
+      },
+      {
+        id: `1202-27`,
+        exam: `1202`,
+        qNum: 27,
+        topic: `conjunctions`,
+        prompt: `Because the city has built more cycle lanes, fewer people use motorbikes for short trips.`,
+        cue: `Use “so”`,
+        starter: `The city has built more cycle lanes`,
+        answers: [
+          `The city has built more cycle lanes, so fewer people use motorbikes for short trips.`
+        ],
+        formula: `Because + MĐ1, MĐ2  ⇔  MĐ1, so + MĐ2`,
+        aiSteps: [
+          `<strong>Bước 1 — Bỏ "Because":</strong> Mệnh đề nguyên nhân (<em>the city has built more cycle lanes</em>) đứng đầu câu và không có <em>Because</em>.`,
+          `<strong>Bước 2 — Thêm ", so":</strong> Ngay sau dấu phẩy cuối mệnh đề 1, thêm liên từ kết quả <strong>so</strong> rồi nối tiếp mệnh đề 2.`,
+          `<strong>Bước 3 — Giữ nguyên thì:</strong> Giữ nguyên <em>has built</em> (HTHT) và <em>use</em> (HTĐ) như câu gốc.`
+        ],
+        trap: `Lỗi hay gặp: Quên dấu phẩy trước "so" hoặc vẫn giữ "Because" ở đầu câu.`,
+        checkDiagnostics: function(norm) {
+          if (norm.includes(`because`)) return `Phát hiện lỗi: Khi đã dùng "so" thì phải bỏ hoàn toàn từ "Because".`;
+          return ``;
+        }
+      },
+      {
+        id: `1202-28`,
+        exam: `1202`,
+        qNum: 28,
+        topic: `conjunctions`,
+        prompt: `Many young people move to big cities. They want to seek better job opportunities there.`,
+        cue: `Use “because”`,
+        starter: `Many young people move to big cities`,
+        answers: [
+          `Many young people move to big cities because they want to seek better job opportunities there.`,
+          `Many young people move to big cities because they want to seek better job opportunities.`
+        ],
+        formula: `Mệnh đề kết quả + because + Mệnh đề nguyên nhân (không có dấu phẩy trước because)`,
+        aiSteps: [
+          `<strong>Bước 1 — Xác định mối quan hệ:</strong> Câu 1 là hành động (<em>move to big cities</em>), câu 2 là lý do (<em>want to seek better job opportunities there</em>).`,
+          `<strong>Bước 2 — Nối bằng "because":</strong> Đặt <strong>because</strong> trực tiếp giữa hai câu (không thêm dấu phẩy trước <em>because</em>).`,
+          `<strong>Bước 3 — Chỉnh viết hoa:</strong> Đổi <em>They</em> thành chữ thường <strong>they</strong>.`
+        ],
+        trap: `Lỗi hay gặp: Dùng nhầm "because of" (sau because of phải là cụm danh từ/V-ing, không dùng mệnh đề "they want...").`,
+        checkDiagnostics: function(norm) {
+          if (norm.includes(`because of`)) return `Phát hiện lỗi: Đề yêu cầu dùng "because" + mệnh đề ("they want..."), không dùng "because of".`;
+          return ``;
+        }
+      },
+
+      // --- MÃ ĐỀ 1203 ---
+      {
+        id: `1203-25`,
+        exam: `1203`,
+        qNum: 25,
+        topic: `present_perfect`,
+        prompt: `Minh began working as a software developer in 2022.`,
+        cue: `Use “since”`,
+        starter: `Minh has`,
+        answers: [
+          `Minh has worked as a software developer since 2022.`,
+          `Minh has been working as a software developer since 2022.`
+        ],
+        formula: `S + began/started + V-ing + in + [năm]  ⇔  S + have/has + V3/ed (hoặc been V-ing) + since + [năm]`,
+        aiSteps: [
+          `<strong>Bước 1 — Chia động từ:</strong> Chủ ngữ <em>Minh</em> (ngôi 3 số ít) dùng <strong>has</strong>. Bỏ <em>began</em>, đưa động từ chính <em>work</em> về V3 là <strong>worked</strong> (hoặc <strong>been working</strong>).`,
+          `<strong>Bước 2 — Giữ cụm nghề nghiệp:</strong> Giữ nguyên <em>as a software developer</em>.`,
+          `<strong>Bước 3 — Đổi giới từ thời gian:</strong> Thay <em>in 2022</em> thành <strong>since 2022</strong>.`
+        ],
+        trap: `Lỗi hay gặp: Giữ lại giới từ "in" sau "since" ("since in 2022" — sai ngữ pháp) hoặc chia "Minh has working" (thiếu "been").`,
+        checkDiagnostics: function(norm) {
+          if (norm.includes(`since in`)) return `Phát hiện lỗi: Phải bỏ giới từ "in", chỉ viết "since 2022".`;
+          if (norm.includes(`has working`)) return `Phát hiện lỗi ngữ pháp: Sau "has" phải là V3 ("worked") hoặc "been working", không dùng trực tiếp "has working".`;
+          if (norm.includes(`began`)) return `Phát hiện lỗi: Cần bỏ động từ "began" khi chuyển sang thì Hiện tại hoàn thành.`;
+          return ``;
+        }
+      },
+      {
+        id: `1203-26`,
+        exam: `1203`,
+        qNum: 26,
+        topic: `double_comp`,
+        prompt: `When you gain more work experience, it becomes easier to find a good job.`,
+        cue: `Use “The more ..., the easier ...”`,
+        starter: `The more work experience`,
+        answers: [
+          `The more work experience you gain, the easier it becomes to find a good job.`,
+          `The more work experience you gain, the easier it is to find a good job.`
+        ],
+        formula: `The + more + N + S1 + V1,  the + adj-er + S2 + V2`,
+        aiSteps: [
+          `<strong>Bước 1 — Vế 1:</strong> Bỏ <em>When</em>. Đưa cụm danh từ không đếm được <em>work experience</em> đi sau <em>The more</em>, rồi tới <em>you gain</em> → <strong>The more work experience you gain,</strong>`,
+          `<strong>Bước 2 — Vế 2:</strong> Đưa tính từ so sánh hơn <em>easier</em> lên sau <em>the</em>, theo sau là phần còn lại <em>it becomes to find a good job</em>.`,
+          `<strong>Bước 3 — Kiểm tra:</strong> Không thêm <em>more</em> trước <em>easier</em>.`
+        ],
+        trap: `Lỗi hay gặp: Viết thừa "more" thành "the more easier" hoặc quên dấu phẩy giữa hai vế.`,
+        checkDiagnostics: function(norm) {
+          if (norm.includes(`more easier`)) return `Phát hiện lỗi: "easier" đã là dạng so sánh hơn của "easy", tuyệt đối không viết "more easier".`;
+          return ``;
+        }
+      },
+      {
+        id: `1203-27`,
+        exam: `1203`,
+        qNum: 27,
+        topic: `conjunctions`,
+        prompt: `Working in a hospital is stressful. However, it is a very rewarding career.`,
+        cue: `Use “yet”`,
+        starter: `Working in a hospital is stressful`,
+        answers: [
+          `Working in a hospital is stressful, yet it is a very rewarding career.`
+        ],
+        formula: `Mệnh đề 1 + , yet + Mệnh đề 2  (tương đương nghĩa với "but")`,
+        aiSteps: [
+          `<strong>Bước 1 — Hiểu vai trò của "yet":</strong> Trong câu ghép, <em>yet</em> là liên từ kết hợp mang nghĩa "nhưng / tuy vậy", thay thế cho trạng từ liên kết <em>However</em>.`,
+          `<strong>Bước 2 — Nối hai câu:</strong> Bỏ dấu chấm và từ <em>However,</em>. Đặt dấu phẩy + <strong>yet</strong> vào giữa hai mệnh đề: <strong>Working in a hospital is stressful, yet it is a very rewarding career.</strong>`
+        ],
+        trap: `Lỗi hay gặp: Giữ lại "However" hoặc thiếu dấu phẩy trước "yet".`,
+        checkDiagnostics: function(norm) {
+          if (norm.includes(`however`)) return `Phát hiện lỗi: Khi đã dùng "yet", cần bỏ từ "However" đi.`;
+          return ``;
+        }
+      },
+      {
+        id: `1203-28`,
+        exam: `1203`,
+        qNum: 28,
+        topic: `conjunctions`,
+        prompt: `Lan wanted to improve her communication skills, so she joined a volunteer club.`,
+        cue: `Use “so that”`,
+        starter: `Lan joined`,
+        answers: [
+          `Lan joined a volunteer club so that she could improve her communication skills.`,
+          `Lan joined a volunteer club so that she would improve her communication skills.`,
+          `Lan joined a volunteer club so that she might improve her communication skills.`
+        ],
+        formula: `S + V(quá khứ) + ... + so that + S + could/would + V-inf`,
+        aiSteps: [
+          `<strong>Bước 1 — Đảo trật tự Hành động – Mục đích:</strong> Đưa hành động lên trước: <strong>Lan joined a volunteer club</strong>.`,
+          `<strong>Bước 2 — Dùng "so that" diễn tả mục đích:</strong> Thay <em>wanted to improve</em> bằng mệnh đề mục đích với <em>so that</em> + chủ ngữ <strong>she</strong>.`,
+          `<strong>Bước 3 — Phối hợp thì quá khứ:</strong> Vì động từ chính <em>joined</em> ở thì Quá khứ đơn, động từ khuyết thiếu sau <em>so that</em> phải chia quá khứ là <strong>could</strong> (không dùng <em>can</em>): <strong>so that she could improve her communication skills.</strong>`
+        ],
+        trap: `Lỗi hay gặp: Dùng "can" thay vì "could" (sai thì), hoặc giữ nguyên "wanted to" sau "so that".`,
+        checkDiagnostics: function(norm) {
+          if (norm.includes(`she can `)) return `Lỗi phối hợp thì: Động từ "joined" ở quá khứ đơn, nên sau "so that" phải dùng "could" thay vì "can".`;
+          if (norm.includes(`wanted to`)) return `Phát hiện lỗi: Cụm "wanted to" đã được thay thế bằng cấu trúc "so that she could...".`;
+          return ``;
+        }
+      },
+
+      // --- MÃ ĐỀ 1204 ---
+      {
+        id: `1204-25`,
+        exam: `1204`,
+        qNum: 25,
+        topic: `present_perfect`,
+        prompt: `Nam has been to a job fair once before.`,
+        cue: `Rewrite without changing meaning`,
+        starter: `This is`,
+        answers: [
+          `This is the second time Nam has been to a job fair.`
+        ],
+        formula: `S + have/has + V3/ed + once before  ⇔  This is the second time + S + have/has + V3/ed`,
+        aiSteps: [
+          `<strong>Bước 1 — Đếm số lần chính xác:</strong> Câu gốc nói <em>Nam has been to a job fair <strong>once before</strong></em> (Nam đã từng đi hội chợ việc làm <strong>1 lần trước đây</strong>). Vậy lần đang nói đến (<em>This is...</em>) là <strong>lần thứ hai</strong>!`,
+          `<strong>Bước 2 — Áp dụng cấu trúc:</strong> <strong>This is the second time</strong> + mệnh đề Hiện tại hoàn thành <strong>Nam has been to a job fair</strong>.`,
+          `<strong>Bước 3 — Bỏ cụm thừa:</strong> Bỏ <em>once before</em> ở cuối câu.`
+        ],
+        trap: `Bẫy kinh điển: Nhiều học sinh đọc lướt và viết "the first time" theo thói quen! Hãy nhớ: "never ... before" → first time; còn "once before" → second time.`,
+        checkDiagnostics: function(norm) {
+          if (norm.includes(`first time`)) return `Bẫy đề thi! Câu gốc có chữ "once before" (đã đi 1 lần trước đó), nên lần này phải là "the second time", không phải "the first time".`;
+          if (norm.includes(`once before`)) return `Phát hiện lỗi: Khi đã chuyển thành "the second time", phải bỏ cụm "once before" ở cuối câu.`;
+          return ``;
+        }
+      },
+      {
+        id: `1204-26`,
+        exam: `1204`,
+        qNum: 26,
+        topic: `double_comp`,
+        prompt: `If you get more work experience, you will have a greater chance of employment.`,
+        cue: `Rewrite using Double Comparative`,
+        starter: `The more work experience you get,`,
+        answers: [
+          `The more work experience you get, the greater chance of employment you will have.`
+        ],
+        formula: `The more + N + S1 + V1,  the + adj-er + N + S2 + V2`,
+        aiSteps: [
+          `<strong>Bước 1 — Quan sát vế 1 đã cho:</strong> <em>The more work experience you get,</em> (đã bỏ <em>If</em>).`,
+          `<strong>Bước 2 — Xây dựng vế 2:</strong> Từ <em>you will have a greater chance of employment</em>, đưa cụm danh từ chứa so sánh hơn <strong>greater chance of employment</strong> lên ngay sau <strong>the</strong>.`,
+          `<strong>Bước 3 — Bỏ mạo từ "a":</strong> Vì đã có <strong>the</strong> đứng đầu vế so sánh kép, bắt buộc bỏ mạo từ <em>a</em> → <strong>the greater chance of employment you will have.</strong>`
+        ],
+        trap: `Lỗi hay gặp: Giữ lại chữ "a" thành "the a greater chance" hoặc bỏ quên "will" của vế câu gốc.`,
+        checkDiagnostics: function(norm) {
+          if (norm.includes(`the a greater`)) return `Phát hiện lỗi: Phải bỏ mạo từ "a" trước "greater" vì đã có "the" đứng đầu vế so sánh kép.`;
+          return ``;
+        }
+      },
+      {
+        id: `1204-27`,
+        exam: `1204`,
+        qNum: 27,
+        topic: `other_structures`,
+        prompt: `People learn English well. They will have a better chance of getting a job.`,
+        cue: `Rewrite using Conditional Type 1`,
+        starter: `If people`,
+        answers: [
+          `If people learn English well, they will have a better chance of getting a job.`
+        ],
+        formula: `If + S + V(Hiện tại đơn), S + will + V-inf`,
+        aiSteps: [
+          `<strong>Bước 1 — Xác định điều kiện có thật ở hiện tại/tương lai:</strong> Câu 1 ở Hiện tại đơn (<em>learn</em>), câu 2 ở Tương lai đơn (<em>will have</em>) → dùng <strong>Câu điều kiện loại 1</strong>.`,
+          `<strong>Bước 2 — Ghép câu:</strong> Đặt <em>If</em> trước vế điều kiện: <strong>If people learn English well,</strong>.`,
+          `<strong>Bước 3 — Nối mệnh đề chính:</strong> Thêm dấu phẩy và viết thường <em>They</em> → <strong>they will have a better chance of getting a job.</strong>`
+        ],
+        trap: `Lỗi hay gặp: Quên dấu phẩy sau mệnh đề If hoặc chia nhầm thì sang điều kiện loại 2 ("learned" / "would").`,
+        checkDiagnostics: function(norm) {
+          if (norm.includes(`learned`) || norm.includes(`would`)) return `Chú ý: Tình huống có thật ở hiện tại/tương lai, dùng Câu điều kiện loại 1 (learn ... will have), không lùi về loại 2.`;
+          return ``;
+        }
+      },
+      {
+        id: `1204-28`,
+        exam: `1204`,
+        qNum: 28,
+        topic: `present_perfect`,
+        prompt: `It is a long time since we last met.`,
+        cue: `Rewrite using Present Perfect`,
+        starter: `We have`,
+        answers: [
+          `We haven't met for a long time.`,
+          `We have not met for a long time.`
+        ],
+        formula: `It is + [khoảng thời gian] + since + S + last + V2/ed  ⇔  S + haven't/hasn't + V3/ed + for + [khoảng thời gian]`,
+        aiSteps: [
+          `<strong>Bước 1 — Chuyển sang phủ định Hiện tại hoàn thành:</strong> "Đã lâu rồi kể từ lần cuối chúng ta gặp nhau" = "Chúng ta đã không gặp nhau trong một khoảng thời gian dài".`,
+          `<strong>Bước 2 — Biến đổi động từ:</strong> Dùng <strong>We haven't met</strong> (hoặc <strong>We have not met</strong>). Nhớ bỏ chữ <em>last</em>.`,
+          `<strong>Bước 3 — Biến đổi thời gian:</strong> Đổi <em>It is a long time since</em> thành <strong>for a long time</strong> ở cuối câu.`
+        ],
+        trap: `Lỗi hay gặp: Bỏ quên phủ định (viết "We have met for a long time" → bị ngược nghĩa hoàn toàn!) hoặc giữ lại chữ "last".`,
+        checkDiagnostics: function(norm) {
+          if (norm.includes(`we have met`) && !norm.includes(`not`)) return `Lỗi ngược nghĩa! Cấu trúc "It is a long time since..." phải chuyển sang câu PHỦ ĐỊNH: "We haven't met / have not met for a long time."`;
+          if (norm.includes(`last`)) return `Phát hiện lỗi: Cần bỏ chữ "last" khi chuyển sang thì Hiện tại hoàn thành phủ định.`;
+          return ``;
+        }
+      },
+
+      // --- MÃ ĐỀ 1205 ---
+      {
+        id: `1205-25`,
+        exam: `1205`,
+        qNum: 25,
+        topic: `double_comp`,
+        prompt: `The city becomes more crowded. It is harder to find a seat on the bus.`,
+        cue: `Use “The more ..., the ...”`,
+        starter: `The more crowded`,
+        answers: [
+          `The more crowded the city becomes, the harder it is to find a seat on the bus.`
+        ],
+        formula: `The + more + [adj dài] + S1 + V1,  the + [adj-er] + S2 + V2`,
+        aiSteps: [
+          `<strong>Bước 1 — Vế 1:</strong> Đưa <em>more crowded</em> lên sau <em>The</em>, theo sau là <em>the city becomes</em> → <strong>The more crowded the city becomes,</strong>`,
+          `<strong>Bước 2 — Vế 2:</strong> Đưa tính từ so sánh hơn ngắn <em>harder</em> lên sau <em>the</em> → <strong>the harder it is to find a seat on the bus.</strong>`
+        ],
+        trap: `Lỗi hay gặp: Viết nhầm "the more harder" (thừa more) hoặc đảo "to find a seat" lên trước "it is".`,
+        checkDiagnostics: function(norm) {
+          if (norm.includes(`more harder`)) return `Phát hiện lỗi: "harder" đã là so sánh hơn, không thêm "more" phía trước.`;
+          return ``;
+        }
+      },
+      {
+        id: `1205-26`,
+        exam: `1205`,
+        qNum: 26,
+        topic: `rel_clause`,
+        prompt: `Lan does a part-time job on Saturdays. This helps her earn extra money.`,
+        cue: `Use “, which”`,
+        starter: `Lan does a part-time job on Saturdays,`,
+        answers: [
+          `Lan does a part-time job on Saturdays, which helps her earn extra money.`
+        ],
+        formula: `Mệnh đề 1 + , which + V(chia số ít)...  (thay cho cả mệnh đề đứng trước)`,
+        aiSteps: [
+          `<strong>Bước 1 — Hiểu chức năng của ", which":</strong> Đại từ quan hệ <em>which</em> đứng sau dấu phẩy để thay thế cho <strong>cả sự việc</strong> ở mệnh đề trước (<em>Lan does a part-time job on Saturdays</em>), tương ứng với từ <em>This</em> ở câu 2.`,
+          `<strong>Bước 2 — Ghép câu:</strong> Thay dấu chấm và từ <em>This</em> bằng <strong>which</strong> sau dấu phẩy → <strong>Lan does a part-time job on Saturdays, which helps her earn extra money.</strong>`
+        ],
+        trap: `Lỗi hay gặp: Dùng "that" thay cho "which" (sau dấu phẩy tuyệt đối không dùng "that") hoặc bỏ chia "-s" ở động từ "helps".`,
+        checkDiagnostics: function(norm) {
+          if (norm.includes(`, that`)) return `Phát hiện lỗi: Mệnh đề quan hệ có dấu phẩy tuyệt đối không được dùng "that", phải dùng "which".`;
+          if (norm.includes(`which help `)) return `Lỗi chia động từ: "which" thay cho cả một mệnh đề nên động từ đi sau phải chia số ít ("helps").`;
+          return ``;
+        }
+      },
+      {
+        id: `1205-27`,
+        exam: `1205`,
+        qNum: 27,
+        topic: `other_structures`,
+        prompt: `He has a summer job that lasts three months.`,
+        cue: `Use a compound adjective`,
+        starter: `He has a`,
+        answers: [
+          `He has a three-month summer job.`,
+          `He has a 3-month summer job.`
+        ],
+        formula: `a/an + [số đếm]-[danh từ số ít] + Danh từ chính`,
+        aiSteps: [
+          `<strong>Bước 1 — Tạo tính từ ghép từ cụm "that lasts three months":</strong> Ghép số từ và danh từ bằng dấu gạch nối thành <strong>three-month</strong>.`,
+          `<strong>Bước 2 — Quy tắc bắt buộc:</strong> Vì <em>three-month</em> đóng vai trò tính từ bổ nghĩa cho danh từ <em>summer job</em>, danh từ <em>month</em> bên trong tính từ ghép <strong>không được thêm -s</strong> (bỏ <em>-s</em> ở <em>months</em>).`,
+          `<strong>Bước 3 — Đặt trước danh từ chính:</strong> Bỏ <em>that lasts</em>, đặt <em>three-month</em> vào trước <em>summer job</em> → <strong>He has a three-month summer job.</strong>`
+        ],
+        trap: `Lỗi hay gặp nhất: Giữ nguyên chữ "s" viết thành "three-months" hoặc quên dấu gạch nối giữa "three" và "month".`,
+        checkDiagnostics: function(norm) {
+          if (norm.includes(`three-months`) || norm.includes(`three months`)) return `Phát hiện lỗi kinh điển! Danh từ trong tính từ ghép đứng trước danh từ khác phải ở dạng SỐ ÍT (bỏ -s) và có dấu gạch nối: "three-month".`;
+          if (norm.includes(`three month`)) return `Chú ý dấu câu: Tính từ ghép "three-month" cần có dấu gạch nối (-) ở giữa.`;
+          return ``;
+        }
+      },
+      {
+        id: `1205-28`,
+        exam: `1205`,
+        qNum: 28,
+        topic: `present_perfect`,
+        prompt: `Minh started learning English five years ago.`,
+        cue: `Use the present perfect`,
+        starter: `Minh has`,
+        answers: [
+          `Minh has learned English for five years.`,
+          `Minh has learnt English for five years.`,
+          `Minh has been learning English for five years.`
+        ],
+        formula: `S + started + V-ing + O + [thời gian] + ago  ⇔  S + have/has + V3/ed (hoặc been V-ing) + O + for + [thời gian]`,
+        aiSteps: [
+          `<strong>Bước 1 — Chuyển sang Hiện tại hoàn thành:</strong> Bỏ <em>started</em>, chia động từ chính <em>learn</em> thành V3 là <strong>learned</strong> hoặc <strong>learnt</strong> (hoặc <strong>been learning</strong>) sau <em>Minh has</em>.`,
+          `<strong>Bước 2 — Đổi trạng ngữ:</strong> Bỏ <em>ago</em>, thêm <strong>for</strong> trước khoảng thời gian <em>five years</em> → <strong>for five years</strong>.`
+        ],
+        trap: `Lỗi hay gặp: Quên bỏ "ago" hoặc quên chữ "for" trước "five years".`,
+        checkDiagnostics: function(norm) {
+          if (norm.includes(`ago`)) return `Phát hiện lỗi: Cần bỏ chữ "ago" ở cuối câu khi chuyển sang thì Hiện tại hoàn thành.`;
+          if (norm.includes(`started`)) return `Phát hiện lỗi: Cần bỏ động từ "started" và chia động từ "learn" về V3 ("learned"/"learnt").`;
+          return ``;
+        }
+      },
+
+      // --- MÃ ĐỀ 1206 ---
+      {
+        id: `1206-25`,
+        exam: `1206`,
+        qNum: 25,
+        topic: `rel_clause`,
+        prompt: `Lan uses public transport every day. This helps reduce carbon emissions.`,
+        cue: `Use “, which”`,
+        starter: `Lan uses public transport every day`,
+        answers: [
+          `Lan uses public transport every day, which helps reduce carbon emissions.`
+        ],
+        formula: `Mệnh đề 1 + , which + V(số ít)...`,
+        aiSteps: [
+          `<strong>Bước 1 — Chú ý dấu phẩy:</strong> Phần gợi ý của đề 1206 chưa có dấu phẩy ở cuối, vì vậy bạn <strong>phải tự thêm dấu phẩy (,)</strong> ngay sau <em>every day</em>.`,
+          `<strong>Bước 2 — Thay "This" bằng "which":</strong> Bỏ dấu chấm và chữ <em>This</em>, nối tiếp bằng <strong>, which helps reduce carbon emissions.</strong>`
+        ],
+        trap: `Lỗi hay gặp: Quên thêm dấu phẩy trước "which" (vì phần đầu gợi ý của mã đề 1206 không in sẵn dấu phẩy như mã đề 1205).`,
+        checkDiagnostics: function(norm) {
+          if (norm.includes(`day which`)) return `Chú ý dấu câu: Mệnh đề quan hệ nối tiếp thay cho cả câu trước bắt buộc phải có dấu phẩy trước "which" (", which").`;
+          if (norm.includes(`, that`)) return `Phát hiện lỗi: Sau dấu phẩy không được dùng "that", phải dùng "which".`;
+          return ``;
+        }
+      },
+      {
+        id: `1206-26`,
+        exam: `1206`,
+        qNum: 26,
+        topic: `conjunctions`,
+        prompt: `Phong was planting trees in the school garden. At that moment, it started to rain heavily.`,
+        cue: `Use “when”`,
+        starter: `Phong was planting trees in the school garden`,
+        answers: [
+          `Phong was planting trees in the school garden when it started to rain heavily.`
+        ],
+        formula: `S1 + was/were + V-ing + when + S2 + V2/ed (hành động đang xảy ra thì có hành động xen vào)`,
+        aiSteps: [
+          `<strong>Bước 1 — Xác định hai hành động:</strong> Hành động đang diễn ra (<em>was planting trees</em> - QKTD) gặp hành động bất ngờ xen vào (<em>started to rain</em> - QKĐ).`,
+          `<strong>Bước 2 — Nối bằng "when":</strong> Đặt <strong>when</strong> ngay trước mệnh đề hành động xen vào (không cần dấu phẩy khi <em>when</em> đứng giữa câu).`,
+          `<strong>Bước 3 — Bỏ cụm chuyển tiếp:</strong> Xóa cụm <em>At that moment,</em> và viết thường chữ <em>it</em> → <strong>when it started to rain heavily.</strong>`
+        ],
+        trap: `Lỗi hay gặp: Giữ lại cụm "At that moment" sau "when" ("when at that moment it started..." — thừa từ).`,
+        checkDiagnostics: function(norm) {
+          if (norm.includes(`at that moment`)) return `Phát hiện lỗi: Cần bỏ cụm "At that moment" vì liên từ "when" đã thay thế chức năng nối thời điểm đó rồi.`;
+          return ``;
+        }
+      },
+      {
+        id: `1206-27`,
+        exam: `1206`,
+        qNum: 27,
+        topic: `double_comp`,
+        prompt: `As more people move to the city, housing becomes more expensive.`,
+        cue: `Use “The more ..., the ...”`,
+        starter: `The more people move to the city`,
+        answers: [
+          `The more people move to the city, the more expensive housing becomes.`
+        ],
+        formula: `The more + N + S1 + V1,  the + more + [adj dài] + S2 + V2`,
+        aiSteps: [
+          `<strong>Bước 1 — Thêm dấu phẩy cho vế 1:</strong> Đề cho <em>The more people move to the city</em> chưa có dấu phẩy → bạn nhớ thêm dấu phẩy (,) ngăn cách.`,
+          `<strong>Bước 2 — Biến đổi vế 2:</strong> <em>expensive</em> là tính từ dài → đưa <strong>the more expensive</strong> lên đầu vế 2, theo sau là chủ ngữ + động từ <strong>housing becomes.</strong>`
+        ],
+        trap: `Lỗi hay gặp: Viết "the more housing becomes expensive" (tách "more" khỏi "expensive") hoặc quên dấu phẩy giữa hai vế.`,
+        checkDiagnostics: function(norm) {
+          if (norm.includes(`housing becomes more expensive`)) return `Phát hiện lỗi: Phải đảo "the more expensive" lên đầu vế 2 trước "housing becomes".`;
+          return ``;
+        }
+      },
+      {
+        id: `1206-28`,
+        exam: `1206`,
+        qNum: 28,
+        topic: `present_perfect`,
+        prompt: `Nam last used single-use plastic bags two months ago.`,
+        cue: `Use the present perfect`,
+        starter: `Nam hasn’t`,
+        answers: [
+          `Nam hasn't used single-use plastic bags for two months.`,
+          `Nam has not used single-use plastic bags for two months.`
+        ],
+        formula: `S + last + V2/ed + O + [thời gian] + ago  ⇔  S + hasn't/haven't + V3/ed + O + for + [thời gian]`,
+        aiSteps: [
+          `<strong>Bước 1 — Bỏ "last" và chia động từ V3:</strong> "Lần cuối Nam dùng... là 2 tháng trước" = "Nam đã không dùng... trong 2 tháng". Sau <em>Nam hasn't</em>, dùng V3 là <strong>used</strong>.`,
+          `<strong>Bước 2 — Giữ nguyên tân ngữ:</strong> <strong>single-use plastic bags</strong>.`,
+          `<strong>Bước 3 — Chuyển đổi trạng ngữ thời gian:</strong> Bỏ <em>ago</em>, thêm <strong>for</strong> trước <em>two months</em> → <strong>for two months.</strong>`
+        ],
+        trap: `Lỗi hay gặp: Giữ lại chữ "last" ("Nam hasn't last used...") hoặc quên bỏ "ago" ở cuối câu.`,
+        checkDiagnostics: function(norm) {
+          if (norm.includes(`last`)) return `Phát hiện lỗi: Khi chuyển sang thì Hiện tại hoàn thành phủ định ("hasn't"), phải bỏ chữ "last".`;
+          if (norm.includes(`ago`)) return `Phát hiện lỗi: Phải bỏ chữ "ago" ở cuối câu khi đã dùng "for two months".`;
+          return ``;
+        }
+      }
+    ];
+
+    // =========================================================================
+    // 2. TRẠNG THÁI ỨNG DỤNG & LƯU TRỮ BẰNG notebookAppApi
+    // =========================================================================
+    let appState = {
+      activeExam: `all`,
+      activeTopic: `all`,
+      examMode: false,
+      entries: {} // { [id]: { input: string, status: 'idle'|'correct'|'near'|'wrong'|'revealed', aiOpen: boolean, diagnostic: string } }
+    };
+
+    function getDefaultEntry() {
+      return { input: ``, status: `idle`, aiOpen: false, diagnostic: `` };
+    }
+
+    function getEntry(id) {
+      if (!appState.entries[id]) {
+        appState.entries[id] = getDefaultEntry();
+      }
+      return appState.entries[id];
+    }
+
+    async function persistState() {
+      if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+        try {
+          await window.notebookAppApi.setAppState(appState);
+        } catch (e) {
+          // Graceful fallback if shim rejects
+        }
+      }
+    }
+
+    // =========================================================================
+    // 3. BỘ CHẤM ĐIỂM THÔNG MINH & CHUẨN HÓA CHUỖI
+    // =========================================================================
+    function normalizeText(str) {
+      return (str || ``)
+        .replace(/[\u2018\u2019]/g, `'`)
+        .replace(/[\u201C\u201D]/g, `"`)
+        .replace(/\s+/g, ` `)
+        .replace(/\s+,/g, `,`)
+        .replace(/\s+\./g, `.`)
+        .trim();
+    }
+
+    function stripLoosePunctuation(str) {
+      return normalizeText(str)
+        .toLowerCase()
+        .replace(/[.,!?;:]/g, ``)
+        .replace(/-/g, ` `)
+        .replace(/\s+/g, ` `)
+        .trim();
+    }
+
+    function normalizeStrictCompare(str) {
+      return normalizeText(str)
+        .toLowerCase()
+        .replace(/\.+$/, ``)
+        .trim();
+    }
+
+    function joinStarterAndInput(starter, cleanedInput) {
+      const cleanStarter = normalizeText(starter);
+      const lowerInput = cleanedInput.toLowerCase();
+      const lowerStarter = cleanStarter.toLowerCase();
+
+      if (!cleanedInput) return ``;
+
+      // Nếu người dùng đã gõ toàn bộ câu (bắt đầu bằng starter)
+      if (lowerInput.startsWith(lowerStarter)) {
+        return cleanedInput;
+      }
+
+      // Trường hợp đặc biệt: starter "We have" nhưng user gõ "We haven't..." hoặc "haven't..." hoặc "n't..."
+      if (lowerStarter === `we have`) {
+        if (lowerInput.startsWith(`we haven't`) || lowerInput.startsWith(`we have not`)) {
+          return cleanedInput;
+        }
+        if (lowerInput.startsWith(`haven't`) || lowerInput.startsWith(`have not`)) {
+          return `We ` + cleanedInput;
+        }
+        if (lowerInput.startsWith(`n't`)) {
+          return `We have` + cleanedInput;
+        }
+      }
+
+      // Trường hợp đặc biệt: starter "Nam hasn't" và user gõ "Nam has not..."
+      if (lowerStarter === `nam hasn't`) {
+        if (lowerInput.startsWith(`nam has not`) || lowerInput.startsWith(`nam hasn't`)) {
+          return cleanedInput;
+        }
+      }
+
+      // Nếu input bắt đầu bằng dấu phẩy, nối liền không khoảng trắng thừa
+      if (cleanedInput.startsWith(`,`)) {
+        return cleanStarter + cleanedInput;
+      }
+      return cleanStarter + ` ` + cleanedInput;
+    }
+
+    function evaluateQuestion(q, rawInput) {
+      const cleanedInput = normalizeText(rawInput);
+      if (!cleanedInput) {
+        return { status: `idle`, assembled: ``, diagnostic: `` };
+      }
+
+      const assembled = joinStarterAndInput(q.starter, cleanedInput);
+      const strictCandidate = normalizeStrictCompare(assembled);
+      const strictDirect = normalizeStrictCompare(cleanedInput);
+
+      // 1. Kiểm tra khớp chính xác với bất kỳ biến thể đáp án chuẩn nào
+      for (let i = 0; i < q.answers.length; i++) {
+        const strictAns = normalizeStrictCompare(q.answers[i]);
+        if (strictCandidate === strictAns || strictDirect === strictAns) {
+          return { status: `correct`, assembled: assembled, diagnostic: `` };
+        }
+      }
+
+      // 2. Kiểm tra lỗi đặc trưng từ A.I
+      let customDiag = ``;
+      if (typeof q.checkDiagnostics === `function`) {
+        customDiag = q.checkDiagnostics(strictCandidate);
+      }
+
+      // 3. Kiểm tra khớp từ vựng nhưng sai dấu phẩy hoặc dấu gạch nối
+      const looseCandidate = stripLoosePunctuation(assembled);
+      const looseDirect = stripLoosePunctuation(cleanedInput);
+      for (let i = 0; i < q.answers.length; i++) {
+        const looseAns = stripLoosePunctuation(q.answers[i]);
+        if (looseCandidate === looseAns || looseDirect === looseAns) {
+          const punctMsg = customDiag || `Từ vựng đã chính xác! Tuy nhiên bạn bị thiếu hoặc đặt sai dấu câu (dấu phẩy giữa các mệnh đề hoặc dấu gạch nối ở tính từ ghép).`;
+          return { status: `near`, assembled: assembled, diagnostic: punctMsg };
+        }
+      }
+
+      // 4. Sai ngữ pháp / cấu trúc
+      const finalDiag = customDiag || `Câu trả lời chưa khớp cấu trúc chuẩn. Hãy mở mục "Giải thích từ A.I" bên dưới để xem từng bước chuyển đổi.`;
+      return { status: `wrong`, assembled: assembled, diagnostic: finalDiag };
+    }
+
+    // =========================================================================
+    // 4. LỌC & TÍNH TOÁN THỐNG KÊ
+    // =========================================================================
+    function getFilteredQuestions() {
+      return QUESTIONS.filter(function(q) {
+        const matchExam = appState.activeExam === `all` || q.exam === appState.activeExam;
+        const matchTopic = appState.activeTopic === `all` || q.topic === appState.activeTopic;
+        return matchExam && matchTopic;
+      });
+    }
+
+    function computeStats() {
+      let checkedCount = 0;
+      let correctCount = 0;
+      const byExam = {};
+      const byTopic = {};
+
+      EXAMS.forEach(function(ex) {
+        byExam[ex] = { total: 0, done: 0, correct: 0 };
+      });
+      Object.keys(TOPIC_LABELS).forEach(function(tp) {
+        byTopic[tp] = { total: 0, done: 0, correct: 0 };
+      });
+
+      QUESTIONS.forEach(function(q) {
+        const entry = getEntry(q.id);
+        byExam[q.exam].total += 1;
+        byTopic[q.topic].total += 1;
+
+        if (entry.status !== `idle`) {
+          checkedCount += 1;
+          byExam[q.exam].done += 1;
+          byTopic[q.topic].done += 1;
+        }
+        if (entry.status === `correct`) {
+          correctCount += 1;
+          byExam[q.exam].correct += 1;
+          byTopic[q.topic].correct += 1;
+        }
+      });
+
+      return {
+        total: QUESTIONS.length,
+        checkedCount: checkedCount,
+        correctCount: correctCount,
+        byExam: byExam,
+        byTopic: byTopic
+      };
+    }
+
+    // =========================================================================
+    // 5. RENDER GIAO DIỆN
+    // =========================================================================
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, `&amp;`)
+        .replace(/</g, `&lt;`)
+        .replace(/>/g, `&gt;`)
+        .replace(/"/g, `&quot;`);
+    }
+
+    function renderSummary(stats) {
+      const pctDone = Math.round((stats.checkedCount / stats.total) * 100);
+      const pctCorrect = stats.checkedCount > 0 ? Math.round((stats.correctCount / stats.checkedCount) * 100) : 0;
+      const pctCorrectTotal = Math.round((stats.correctCount / stats.total) * 100);
+
+      const progEl = document.getElementById(`stat-progress`);
+      const progSubEl = document.getElementById(`stat-progress-sub`);
+      const barProgEl = document.getElementById(`bar-progress`);
+      if (progEl) progEl.textContent = `${stats.checkedCount} / ${stats.total}`;
+      if (progSubEl) {
+        progSubEl.textContent = stats.checkedCount === 0
+          ? `Chưa có câu nào được kiểm tra`
+          : `Đã hoàn thành ${pctDone}% tổng số bài tập`;
+      }
+      if (barProgEl) barProgEl.style.width = `${pctDone}%`;
+
+      const corrEl = document.getElementById(`stat-correct`);
+      const accSubEl = document.getElementById(`stat-accuracy-sub`);
+      const barCorrEl = document.getElementById(`bar-correct`);
+      if (corrEl) corrEl.textContent = `${stats.correctCount} / ${stats.total}`;
+      if (accSubEl) {
+        accSubEl.textContent = stats.checkedCount === 0
+          ? `Tỷ lệ chính xác trên số câu đã chấm: 0%`
+          : `Tỷ lệ chính xác: ${pctCorrect}% (${stats.correctCount}/${stats.checkedCount} câu đã chấm)`;
+      }
+      if (barCorrEl) barCorrEl.style.width = `${pctCorrectTotal}%`;
+
+      const examLabelEl = document.getElementById(`stat-exam-label`);
+      const examScoreEl = document.getElementById(`stat-exam-score`);
+      const examSubEl = document.getElementById(`stat-exam-sub`);
+      if (appState.activeExam === `all`) {
+        const totalPoints = (stats.correctCount * 0.25).toFixed(2);
+        if (examLabelEl) examLabelEl.textContent = `Tổng điểm toàn bộ 6 mã đề`;
+        if (examScoreEl) examScoreEl.textContent = `${totalPoints} / 6.00`;
+        if (examSubEl) examSubEl.textContent = `Mỗi câu viết đúng đạt 0.25 điểm (1.00 điểm / mã đề)`;
+      } else {
+        const exStats = stats.byExam[appState.activeExam];
+        const exPoints = (exStats.correct * 0.25).toFixed(2);
+        if (examLabelEl) examLabelEl.textContent = `Điểm Mã đề ${appState.activeExam}`;
+        if (examScoreEl) examScoreEl.textContent = `${exPoints} / 1.00`;
+        if (examSubEl) examSubEl.textContent = `Đúng ${exStats.correct}/${exStats.total} câu (0.25 điểm/câu)`;
+      }
+    }
+
+    function renderExamTabs(stats) {
+      const container = document.getElementById(`exam-tabs`);
+      if (!container) return;
+
+      let html = `<button type="button" class="chip-btn ${appState.activeExam === `all` ? `is-active` : ``}" onclick="setExamFilter('all')">
+        Tất cả <span class="chip-count">${stats.correctCount}/${stats.total}</span>
+      </button>`;
+
+      EXAMS.forEach(function(ex) {
+        const exStat = stats.byExam[ex];
+        const activeClass = appState.activeExam === ex ? `is-active` : ``;
+        html += `<button type="button" class="chip-btn ${activeClass}" onclick="setExamFilter('${ex}')">
+          Mã ${ex} <span class="chip-count">${exStat.correct}/${exStat.total}</span>
+        </button>`;
+      });
+
+      container.innerHTML = html;
+    }
+
+    function renderTopicSidebar(stats) {
+      const container = document.getElementById(`topic-stats-container`);
+      if (!container) return;
+
+      let html = ``;
+      Object.keys(TOPIC_LABELS).forEach(function(tpKey) {
+        const tpStat = stats.byTopic[tpKey];
+        const pct = tpStat.total > 0 ? Math.round((tpStat.correct / tpStat.total) * 100) : 0;
+        const activeClass = appState.activeTopic === tpKey ? `is-active` : ``;
+        const nextFilter = appState.activeTopic === tpKey ? `all` : tpKey;
+        html += `
+          <button type="button" class="topic-stat-btn ${activeClass}" onclick="setTopicFilter('${nextFilter}')">
+            <div class="topic-stat-top">
+              <span>${TOPIC_LABELS[tpKey]}</span>
+              <span class="topic-stat-count">${tpStat.correct}/${tpStat.total} đúng</span>
+            </div>
+            <div class="mini-bar" aria-hidden="true">
+              <div class="mini-bar-fill" style="width: ${pct}%;"></div>
+            </div>
+          </button>
+        `;
+      });
+      container.innerHTML = html;
+    }
+
+    function getStatusInfo(status) {
+      if (status === `correct`) return { cls: `status-correct`, cardCls: `state-correct`, label: `Chính xác (+0.25đ)` };
+      if (status === `near`) return { cls: `status-near`, cardCls: `state-near`, label: `Gần đúng (Dấu câu)` };
+      if (status === `wrong`) return { cls: `status-wrong`, cardCls: `state-wrong`, label: `Chưa chính xác` };
+      if (status === `revealed`) return { cls: `status-revealed`, cardCls: `state-revealed`, label: `Đã xem đáp án` };
+      return { cls: `status-idle`, cardCls: ``, label: `Chưa chấm` };
+    }
+
+    function renderQuestions() {
+      const container = document.getElementById(`questions-container`);
+      if (!container) return;
+
+      const filtered = getFilteredQuestions();
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="empty-state">
+            <h2 class="exam-title">Không tìm thấy câu hỏi phù hợp</h2>
+            <p class="figure-sub">Bộ lọc hiện tại không có câu hỏi nào. Hãy đặt lại bộ lọc để xem toàn bộ 24 câu.</p>
+            <button type="button" class="btn btn-primary" onclick="clearFilters()">Xem tất cả 24 câu</button>
+          </div>
+        `;
+        return;
+      }
+
+      let html = ``;
+      let lastExam = ``;
+
+      filtered.forEach(function(q) {
+        if (q.exam !== lastExam) {
+          lastExam = q.exam;
+          html += `
+            <div class="exam-divider">
+              <div class="exam-divider-left">
+                <span class="dossier-pill">MÃ ĐỀ ${q.exam}</span>
+                <h2 class="exam-title">Part 1 — Questions 25–28 (1,0 điểm)</h2>
+              </div>
+              <span class="dossier-meta">Viết lại câu không đổi nghĩa</span>
+            </div>
+          `;
+        }
+
+        const entry = getEntry(q.id);
+        const stInfo = getStatusInfo(entry.status);
+        const hideTopic = appState.examMode && entry.status === `idle`;
+        const showFeedback = entry.status !== `idle`;
+
+        let feedbackHtml = ``;
+        if (showFeedback) {
+          const boxClass = entry.status === `correct` ? `is-correct`
+            : entry.status === `near` ? `is-near`
+            : entry.status === `wrong` ? `is-wrong`
+            : `is-revealed`;
+          const titleClass = entry.status === `correct` ? `t-correct`
+            : entry.status === `near` ? `t-near`
+            : entry.status === `wrong` ? `t-wrong`
+            : `t-revealed`;
+          const titleText = entry.status === `correct` ? `Chính xác! Câu viết lại hoàn toàn đạt điểm.`
+            : entry.status === `near` ? `Gần chính xác — Kiểm tra lại dấu câu!`
+            : entry.status === `wrong` ? `Chưa đúng — Đối chiếu đáp án chuẩn bên dưới:`
+            : `Đáp án tham khảo chuẩn:`;
+
+          const altList = q.answers.slice(1);
+          const altHtml = altList.length > 0
+            ? `<div class="alt-answers">Cách viết khác vẫn đúng: ${altList.map(escapeHtml).join(`  •  `)}</div>`
+            : ``;
+
+          const diagHtml = entry.diagnostic
+            ? `<div class="diagnostic-note ${entry.status === `near` ? `is-near` : ``}"><strong>Nhận xét từ A.I:</strong> ${escapeHtml(entry.diagnostic)}</div>`
+            : ``;
+
+          feedbackHtml = `
+            <div class="feedback-box ${boxClass}">
+              <div class="feedback-title ${titleClass}">${titleText}</div>
+              ${diagHtml}
+              <div class="answer-line">${escapeHtml(q.answers[0])}</div>
+              ${altHtml}
+            </div>
+          `;
+        }
+
+        let aiHtml = ``;
+        if (entry.aiOpen) {
+          const stepsHtml = q.aiSteps.map(function(step) {
+            return `<li>${step}</li>`;
+          }).join(``);
+          aiHtml = `
+            <div class="ai-drawer" id="ai-drawer-${q.id}">
+              <div class="ai-header">
+                <div class="ai-badge-group">
+                  <span class="ai-pill">GIẢI THÍCH TỪ A.I</span>
+                  <span class="ai-title">Phân tích ngữ pháp &amp; Tư duy làm bài</span>
+                </div>
+                <span class="dossier-meta">${TOPIC_LABELS[q.topic]}</span>
+              </div>
+              <div class="ai-formula"><strong>Công thức:</strong> ${escapeHtml(q.formula)}</div>
+              <ol class="ai-steps">${stepsHtml}</ol>
+              <div class="ai-trap"><strong>Lưu ý tránh mất điểm:</strong> ${escapeHtml(q.trap)}</div>
+            </div>
+          `;
+        }
+
+        html += `
+          <article class="q-card ${stInfo.cardCls}" id="card-${q.id}">
+            <div class="q-top">
+              <div class="q-meta-left">
+                <span class="index-num">MÃ ${q.exam} • QUESTION ${q.qNum}</span>
+                ${hideTopic ? `` : `<span class="tag-topic">${TOPIC_LABELS[q.topic]}</span>`}
+              </div>
+              <span class="status-badge ${stInfo.cls}">${stInfo.label}</span>
+            </div>
+
+            <div class="q-prompt-box">
+              <p class="q-source-text">${escapeHtml(q.prompt)}</p>
+              ${q.cue && !hideTopic ? `<span class="q-cue">(${escapeHtml(q.cue)})</span>` : (q.cue ? `<span class="q-cue">(${escapeHtml(q.cue)})</span>` : ``)}
+            </div>
+
+            <div class="q-starter-strip">
+              <div>
+                <span class="q-starter-arrow">→</span>
+                <span class="q-starter-text">${escapeHtml(q.starter)} …</span>
+              </div>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="fillStarter('${q.id}')">
+                Chèn đầu câu vào ô nhập
+              </button>
+            </div>
+
+            <div class="q-input-wrap">
+              <div class="input-hint-row">
+                <label class="field-label" for="input-${q.id}">Câu viết lại của bạn (có thể gõ phần tiếp theo hoặc cả câu):</label>
+              </div>
+              <input
+                type="text"
+                id="input-${q.id}"
+                class="q-input"
+                value="${escapeHtml(entry.input)}"
+                placeholder="Ví dụ: gõ phần tiếp nối sau '${escapeHtml(q.starter)}' hoặc gõ trọn vẹn cả câu..."
+                oninput="updateInput('${q.id}', this.value)"
+                onkeydown="handleInputKey(event, '${q.id}')"
+              >
+            </div>
+
+            <div class="q-actions">
+              <button type="button" class="btn btn-primary" onclick="checkSingle('${q.id}')">
+                Kiểm tra
+              </button>
+              <button type="button" class="btn btn-secondary" onclick="revealSingle('${q.id}')">
+                Xem đáp án
+              </button>
+              <button type="button" class="btn btn-ai ${entry.aiOpen ? `is-open` : ``}" onclick="toggleAi('${q.id}')">
+                ${entry.aiOpen ? `Ẩn giải thích A.I` : `Giải thích từ A.I`}
+              </button>
+            </div>
+
+            ${feedbackHtml}
+            ${aiHtml}
+          </article>
+        `;
+      });
+
+      container.innerHTML = html;
+    }
+
+    function renderAll() {
+      const stats = computeStats();
+      renderSummary(stats);
+      renderExamTabs(stats);
+      renderTopicSidebar(stats);
+      renderQuestions();
+
+      const selectEl = document.getElementById(`topic-filter`);
+      if (selectEl) selectEl.value = appState.activeTopic;
+      const modeCb = document.getElementById(`exam-mode-checkbox`);
+      if (modeCb) modeCb.checked = !!appState.examMode;
+    }
+
+    function setToolbarNotice(msg) {
+      const el = document.getElementById(`toolbar-notice`);
+      if (el) el.textContent = msg;
+    }
+
+    // =========================================================================
+    // 6. CÁC HÀM TƯƠNG TÁC (HOISTED FUNCTION DECLARATIONS)
+    // =========================================================================
+    function findQuestion(id) {
+      for (let i = 0; i < QUESTIONS.length; i++) {
+        if (QUESTIONS[i].id === id) return QUESTIONS[i];
+      }
+      return null;
+    }
+
+    function setExamFilter(exam) {
+      appState.activeExam = exam;
+      setToolbarNotice(``);
+      renderAll();
+      persistState();
+    }
+
+    function setTopicFilter(topic) {
+      appState.activeTopic = topic;
+      setToolbarNotice(``);
+      renderAll();
+      persistState();
+    }
+
+    function clearFilters() {
+      appState.activeExam = `all`;
+      appState.activeTopic = `all`;
+      setToolbarNotice(``);
+      renderAll();
+      persistState();
+    }
+
+    function toggleExamMode(checked) {
+      appState.examMode = !!checked;
+      setToolbarNotice(appState.examMode
+        ? `Đã bật Chế độ Thi thử: Nhãn chuyên đề được ẩn trước khi kiểm tra.`
+        : `Đã tắt Chế độ Thi thử: Hiển thị đầy đủ nhãn chuyên đề.`);
+      renderAll();
+      persistState();
+    }
+
+    function updateInput(id, val) {
+      const entry = getEntry(id);
+      entry.input = val;
+      // Nếu người dùng sửa lại bài sau khi đã chấm, đưa trạng thái về idle nhẹ nhàng không làm mất aiOpen
+      if (entry.status !== `idle`) {
+        entry.status = `idle`;
+        entry.diagnostic = ``;
+        const stats = computeStats();
+        renderSummary(stats);
+        renderExamTabs(stats);
+        renderTopicSidebar(stats);
+        const card = document.getElementById(`card-${id}`);
+        if (card) {
+          card.className = `q-card`;
+          const badge = card.querySelector(`.status-badge`);
+          if (badge) {
+            badge.className = `status-badge status-idle`;
+            badge.textContent = `Đã chỉnh sửa — Chưa chấm`;
+          }
+        }
+      }
+      persistState();
+    }
+
+    function fillStarter(id) {
+      const q = findQuestion(id);
+      if (!q) return;
+      const entry = getEntry(id);
+      const cleanStarter = normalizeText(q.starter);
+      const currentClean = normalizeText(entry.input);
+      if (!currentClean.toLowerCase().startsWith(cleanStarter.toLowerCase())) {
+        entry.input = cleanStarter + (cleanStarter.endsWith(`,`) ? ` ` : ` `) + currentClean;
+      }
+      const inputEl = document.getElementById(`input-${id}`);
+      if (inputEl) {
+        inputEl.value = entry.input;
+        inputEl.focus();
+      }
+      persistState();
+    }
+
+    function handleInputKey(event, id) {
+      if (event.key === `Enter`) {
+        event.preventDefault();
+        checkSingle(id);
+      }
+    }
+
+    function checkSingle(id) {
+      const q = findQuestion(id);
+      if (!q) return;
+      const entry = getEntry(id);
+      const trimmed = normalizeText(entry.input);
+      if (!trimmed) {
+        setToolbarNotice(`Bạn chưa nhập câu trả lời cho Mã ${q.exam} — Question ${q.qNum}.`);
+        const inputEl = document.getElementById(`input-${id}`);
+        if (inputEl) inputEl.focus();
+        return;
+      }
+
+      const res = evaluateQuestion(q, entry.input);
+      entry.status = res.status;
+      entry.diagnostic = res.diagnostic;
+      if (res.status === `wrong` || res.status === `near`) {
+        entry.aiOpen = true;
+      }
+      setToolbarNotice(``);
+      renderAll();
+      persistState();
+    }
+
+    function revealSingle(id) {
+      const entry = getEntry(id);
+      entry.status = `revealed`;
+      entry.diagnostic = ``;
+      entry.aiOpen = true;
+      setToolbarNotice(``);
+      renderAll();
+      persistState();
+    }
+
+    function toggleAi(id) {
+      const entry = getEntry(id);
+      entry.aiOpen = !entry.aiOpen;
+      renderAll();
+      persistState();
+    }
+
+    function checkAllVisible() {
+      const filtered = getFilteredQuestions();
+      let checkedAny = 0;
+      let emptyCount = 0;
+
+      filtered.forEach(function(q) {
+        const entry = getEntry(q.id);
+        const trimmed = normalizeText(entry.input);
+        if (trimmed) {
+          const res = evaluateQuestion(q, entry.input);
+          entry.status = res.status;
+          entry.diagnostic = res.diagnostic;
+          checkedAny += 1;
+        } else {
+          emptyCount += 1;
+        }
+      });
+
+      if (checkedAny === 0) {
+        setToolbarNotice(`Chưa có câu nào được nhập nội dung trong danh sách đang xem.`);
+      } else {
+        setToolbarNotice(`Đã chấm ${checkedAny} câu bạn vừa nhập (${emptyCount} câu chưa điền).`);
+      }
+      renderAll();
+      persistState();
+    }
+
+    function revealAllVisible() {
+      const filtered = getFilteredQuestions();
+      filtered.forEach(function(q) {
+        const entry = getEntry(q.id);
+        if (entry.status !== `correct`) {
+          entry.status = `revealed`;
+        }
+        entry.aiOpen = true;
+      });
+      setToolbarNotice(`Đã mở toàn bộ đáp án chuẩn và giải thích A.I cho ${filtered.length} câu đang xem.`);
+      renderAll();
+      persistState();
+    }
+
+    function handleResetAll(btn) {
+      if (!btn) return;
+      if (btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.classList.add(`btn-danger-armed`);
+        btn.textContent = `Nhấn lần nữa để xóa bài làm`;
+        setToolbarNotice(`Cảnh báo: Nhấn lại nút màu đỏ để xác nhận xóa toàn bộ đáp án đã nhập.`);
+        return;
+      }
+      btn.dataset.armed = `false`;
+      btn.classList.remove(`btn-danger-armed`);
+      btn.textContent = `Làm lại tất cả`;
+
+      appState.entries = {};
+      setToolbarNotice(`Đã đặt lại toàn bộ bài làm về trạng thái ban đầu.`);
+      renderAll();
+      persistState();
+    }
+
+    function exportProgress() {
+      const stats = computeStats();
+      let lines = [
+        `BÀI LÀM ÔN TẬP WRITING TIẾNG ANH 12 (GLOBAL SUCCESS)`,
+        `Nguồn: 6 Mã đề (1201 - 1206) - Trường THPT Bù Đăng, Đồng Nai`,
+        `Kết quả: Đúng ${stats.correctCount}/${stats.total} câu (${(stats.correctCount * 0.25).toFixed(2)}/6.00 điểm)`,
+        `================================================================`,
+        ``
+      ];
+
+      QUESTIONS.forEach(function(q) {
+        const entry = getEntry(q.id);
+        const statusText = getStatusInfo(entry.status).label;
+        lines.push(`[Mã ${q.exam} - Question ${q.qNum}] (${TOPIC_LABELS[q.topic]}) - ${statusText}`);
+        lines.push(`Đề bài: ${q.prompt} (${q.cue})`);
+        lines.push(`Gợi ý: ${q.starter} ...`);
+        lines.push(`Bài làm của bạn: ${entry.input ? entry.input : `(Chưa làm)`}`);
+        lines.push(`Đáp án chuẩn: ${q.answers[0]}`);
+        lines.push(`Công thức: ${q.formula}`);
+        lines.push(`----------------------------------------------------------------`);
+      });
+
+      const content = lines.join(`\n`);
+      if (window.notebookAppApi && typeof window.notebookAppApi.triggerFileDownload === `function`) {
+        window.notebookAppApi.triggerFileDownload({
+          content: content,
+          contentType: `text/plain`,
+          encoding: `UTF-8`,
+          filename: `bai_lam_writing_e12_6_made.txt`
+        });
+        setToolbarNotice(`Đã tải xuống tệp bai_lam_writing_e12_6_made.txt.`);
+      } else {
+        setToolbarNotice(`Chức năng tải tệp khả dụng trong môi trường Notebook.`);
+      }
+    }
+
+    // =========================================================================
+    // 7. KHỞI TẠO ỨNG DỤNG
+    // =========================================================================
+    async function initApp() {
+      if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+        try {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === `object`) {
+            if (saved.activeExam) appState.activeExam = saved.activeExam;
+            if (saved.activeTopic) appState.activeTopic = saved.activeTopic;
+            if (typeof saved.examMode === `boolean`) appState.examMode = saved.examMode;
+            if (saved.entries && typeof saved.entries === `object`) appState.entries = saved.entries;
+          }
+        } catch (e) {
+          // Bỏ qua nếu không có state cũ
+        }
+      }
+
+      renderAll();
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    initApp();
+  </script>
+</body>
+</html>
